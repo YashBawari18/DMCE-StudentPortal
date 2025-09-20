@@ -1,0 +1,217 @@
+/* 🌟 Reset + Full Page Gradient Background */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #1D3EA1, #182137, #000000);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 🌟 Signup Container */
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* 🌟 Signup Card */
+.signup-card {
+    background: #ffffff;
+    border: 2px solid #182137;
+    padding: 40px;
+    border-radius: 16px;
+    width: 800px;
+    max-width: 95%;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signup-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* 🌟 Titles */
+.signup-title {
+    color: #1d3ea1;
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.signup-subtitle {
+    color: #000000;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* 🌟 Grid Layout for Inputs */
+.signup-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.signup-grid input {
+    padding: 12px;
+    border: 1px solid #182137;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #000000;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.signup-grid input:focus {
+    border: 1px solid #1d3ea1;
+    box-shadow: 0 0 6px rgba(29, 62, 161, 0.5);
+    outline: none;
+}
+
+/* 🌟 Error Message */
+.error-text {
+    color: #b20f0f;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+/* 🌟 Buttons */
+.btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 12px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.register-btn {
+    background: #1d3ea1;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(29, 62, 161, 0.3);
+    width: 100%;
+}
+
+.register-btn:hover {
+    background: #142a73;
+    box-shadow: 0 6px 14px rgba(29, 62, 161, 0.4);
+}
+
+.login-btn {
+    background: #ffffff;
+    border: 2px solid #182137;
+    color: #000000;
+    font-weight: bold;
+    width: 100%;
+}
+
+.login-btn:hover {
+    background: #f2f2f2;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 🌟 Responsive Design */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .signup-card {
+        width: 90%;
+        padding: 28px;
+    }
+
+    .signup-title {
+        font-size: 24px;
+    }
+
+    .signup-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .signup-container {
+        padding: 10px;
+        /* Prevents content from touching edges */
+    }
+
+    .signup-card {
+        width: 100%;
+        max-width: 420px;
+        /* keeps it centered */
+        padding: 20px;
+    }
+
+    .signup-title {
+        font-size: 20px;
+    }
+
+    .signup-subtitle {
+        font-size: 13px;
+    }
+
+    .signup-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .signup-grid input {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .btn {
+        width: 100%;
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    /* Stack buttons vertically */
+    .register-btn,
+    .login-btn {
+        margin-top: 10px;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+    .signup-card {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .signup-title {
+        font-size: 18px;
+    }
+
+    .signup-subtitle {
+        font-size: 12px;
+    }
+
+    .signup-grid input {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .btn {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
