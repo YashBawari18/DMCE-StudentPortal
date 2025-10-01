@@ -3,11 +3,11 @@ body {
   margin: 0;
   padding: 0;
   height: 100vh;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #1D3EA1, #182137, #000000);
+  background: linear-gradient(135deg, #1d3ea1, #182137, #000000);
 }
 
 /* 🌟 Card Container */
@@ -70,7 +70,7 @@ label {
 }
 
 .form-input:focus {
-  border: 1px solid #1D3EA1;
+  border: 1px solid #1d3ea1;
   box-shadow: 0 0 6px rgba(29, 62, 161, 0.5);
 }
 
@@ -96,7 +96,7 @@ label {
 
 .login-btn,
 .register-btn {
-  background-color: #1D3EA1;
+  background-color: #1d3ea1;
   color: #ffffff;
 }
 
@@ -107,12 +107,12 @@ label {
 
 .signup-btn {
   background-color: transparent;
-  border: 2px solid #1D3EA1;
-  color: #1D3EA1;
+  border: 2px solid #1d3ea1;
+  color: #1d3ea1;
 }
 
 .signup-btn:hover {
-  background-color: #1D3EA1;
+  background-color: #1d3ea1;
   color: #ffffff;
 }
 
@@ -121,7 +121,7 @@ label {
   display: inline-block;
   margin-top: 6px;
   font-size: 13px;
-  color: #1D3EA1;
+  color: #1d3ea1;
   text-decoration: none;
 }
 

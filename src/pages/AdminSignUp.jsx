@@ -8,7 +8,7 @@ function AdminSignUp() {
   const handleSubmit = (e) => {
     e.preventDefault();
     alert("Admin Registered Successfully!");
-    navigate("/");
+    navigate("/AdminStudent");
   };
 
   return (
@@ -34,7 +34,7 @@ function AdminSignUp() {
           <button
             type="button"
             className="btn login-btn"
-            onClick={() => navigate("/")}
+            onClick={() => navigate("/AdminStudent")}
           >
             Login
           </button>
